@@ -1,110 +1,45 @@
-<!--START_SECTION:header-->
-<div align="center">
-  <p align="center">
-    <img 
-      alt="DIO Education" 
-      src="https://raw.githubusercontent.com/digitalinnovationone/template-github-trilha/main/.github/assets/logo.webp" 
-      width="100px" 
-    />
-    <h1>Título do Curso ou Projeto</h1>
-  </p>
-</div>
-<!--END_SECTION:header-->
+# Copilot Prompts - Mentor IA de Carreira em Tecnologia
 
-<p align="center">
-  <img src="https://img.shields.io/static/v1?label=DIO&message=Education&color=E94D5F&labelColor=202024" alt="DIO Project" />
-  <a href="NIVEL"><img  src="https://img.shields.io/static/v1?label=Nivel&message=Basico&color=E94D5F&labelColor=202024" alt="Nivel"></a>
+Colecao de prompts para usar no GitHub Copilot como um mentor de carreira em tecnologia.
 
-</p>
+Este repositorio organiza agentes com papeis complementares:
 
-<!--  -->
-<table align="center">
-<thead>
-  <tr>
-    <td>
-        <p align="center">Expert</p>
-        <a href="https://github.com/felipeAguiarCode">
-        <img src="https://avatars0.githubusercontent.com/u/37452836?v=3&s=115" alt="@felipeAguiarCode"><br>
-      </a>
-    </td>
-    <td colspan="3">
-    <p>🎉 10y+ em sistemas comerciais com .NET C# e NODE.JS.
-      <br/>
-     🌟 Desenvolvedor fullstack - Coordenador de educação na DIO
-      <br/>
-    👨‍💻 Foco em front-ends SPA com React, Angular e Vue.js
-    </p>
-      <a 
-      href="https://www.linkedin.com/in/felipe-me/" 
-      align="center">
-           <img 
-            align="center" 
-            alt="Material de Apoio" 
-            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-            >
-        </a>
-        <a href="https://www.instagram.com/felipeaguiar.exe/" target="_blank">
-            <img 
-              align="center" 
-              alt="Instagram" 
-              src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-            >
-        </a>
-    </td>
-  </tr>
-</thead>
-</table>
-<!--  -->
+- AGENT 1 - Entrevistador de Carreira em Tecnologia: conduz uma entrevista guiada para entender contexto, objetivo, disponibilidade e nivel atual.
+- AGENT 2 - Planejador de Carreiras: transforma as respostas da entrevista em um plano pratico de evolucao com foco em estudos e projetos.
 
-<br/>
-<br/>
+## Visao Geral
 
-## 💻 Sobre o Projeto
+A proposta e usar IA como mentoria estruturada:
 
-Vamos construir uma página spa, responsiva, para usar em diversos tipos de micro, pequena e média empresas. Contém as seguintes seções: Header, Navigation, Home, Sobre, Serviços, Depoimentos, Contato e Footer que faz xxx e yyy
+1. O AGENT 1 coleta informacoes relevantes sobre perfil e metas.
+2. O AGENT 2 gera uma trilha personalizada com etapas claras.
+3. O usuario segue o plano, revisa periodicamente e ajusta com novas interacoes.
 
-## 📚 Pré-requisitos de Habilidades e Níveis de Conhecimento
+## Estrutura do Repositorio
 
-Antes de ingressar neste conteúdo, é necessário possuir conhecimento prévio nas seguintes áreas:
+- AGENT 1 - Entrevistador de Carreira em Tecnologia/
+- AGENT 2 - Planejador de Carreiras/
+- readme.md
+- readmeInes.md
 
-- [habilidades ou conhecimentos prévios necessários] | [Básico, Intermediário, Avançado ou Especialista]
+## Como Usar
 
-- _Exemplo_:
+1. Abra os prompts do AGENT 1 e execute a entrevista completa.
+2. Copie o resumo das respostas principais.
+3. Passe esse resumo para o AGENT 2.
+4. Gere o plano de carreira com metas semanais e entregas praticas.
+5. Revise a trilha a cada 2 ou 4 semanas.
 
-  - Java | Básico
-  - Gerenciamento de pacotes | Básico
-  -
+## Resultado Esperado
 
-- [Outros pré-requisitos, se aplicável]
+Ao final do fluxo, voce deve ter:
 
-- _Exemplo_:
-  - Lógica de programação
-  - Javascript
+- Diagnostico de nivel e direcionamento de area.
+- Plano de estudo e pratica com prioridade.
+- Proximos projetos para portfolio.
+- Roteiro de curto prazo para evolucao profissional.
 
-## 🛠️ Habilidades e Sub-habilidades que vamos aprender neste conteúdo
+## Observacoes
 
-- [Lista das habilidades principais a serem desenvolvidas]
-
-  - [Subhabilidades relacionadas, se aplicável]
-
-- _Exemplo_:
-  - Java
-    - Api Rest
-
-## 🎯 Objetivos e Resultados Esperados
-
-Após a conclusão do curso/projeto, os estudantes estarão aptos a:
-
-- [Descrição do que os estudantes serão capazes de fazer]
-- [Projetos ou soluções que os estudantes estarão aptos a construir]
-
-<!--START_SECTION:footer-->
-
-<br />
-<br />
-
-<p align="center">
-  <a href="https://www.dio.me/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/digitalinnovationone/template-github-trilha/main/.github/assets/footer.png" alt="banner"/>
-  </a>
-</p>
+- Este repositorio foca em prompts e organizacao de mentoria, nao em codigo de aplicacao.
+- Ajuste os prompts conforme seu objetivo (vaga, freela, transicao de carreira, especializacao).
